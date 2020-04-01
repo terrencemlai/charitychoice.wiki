@@ -95,3 +95,14 @@ _Reminder: Visitors do not have to create an account to favorite a project, only
 | `email`  | string  | not null, foreign key |
 * `id` automatically generated but won't be used
 * `project_id` references `projects`
+
+## `responses`
+_Reminder: Only teachers can submit responses to donations on project activity timelines._
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `donation_id`  | integer  | not null, foreign key |
+| `teacher_id`  | integer  | not null, foreign key |
+| `response`  | string  | not null |
+* `donation_id` references `donations`
+* `teacher_id` references `teachers`
