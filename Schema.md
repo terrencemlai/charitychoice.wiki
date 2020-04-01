@@ -26,10 +26,13 @@
 | `city`  | string  | not null |
 | `state`  | string  | not null  |
 | `school_id`  | integer  | not null, foreign key  |
+| `password_digest`  | string  | not null, indexed |
+| `session_token`  | string  | not null, indexed  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 * index on `email, unique: true`
-* index on `school_id`
+* index on `session_token, unique: true`
+* index on `school_id`, `password_digest`
 * `school_id` references `schools`
 * additional associations with `comments`
 
