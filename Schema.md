@@ -13,7 +13,7 @@
 * index on `item_list_id`, `teacher_id`
 * `item_list_id` references `itemlists`
 * `teacher_id` references `teachers`
-* additional associations with `schools` (through `:teachers`), `donations`, `comments`, `favorites`
+* additional associations with `schools` (through `:teachers`), `donations`, `categories`, `comments`, `favorites`
 
 ## `teachers`
 | column  | type | details |
@@ -22,8 +22,8 @@
 | `honorific`  | string  | not null |
 | `first_name`  | string  | not null |
 | `last_name`  | string  | not null  |
-| `email`  | string  | not null |
-| `city`  | string  | not null, foreign key  |
+| `email`  | string  | not null, indexed |
+| `city`  | string  | not null |
 | `state`  | string  | not null  |
 | `school_id`  | integer  | not null, foreign key  |
 | `created at`  | datetime  | not null  |
@@ -32,3 +32,38 @@
 * index on `school_id`
 * `school_id` references `schools`
 * additional associations with `comments`
+
+## `donations`
+_Reminder: Visitors do not have to create an account to make a donation, only e-mail.  The name and location information can be different for each donation._
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `first_name`  | string  | not null |
+| `last_name`  | string  | not null  |
+| `relationship`  | string  | not null |
+| `email`  | string  | not null |
+| `city`  | string  | not null |
+| `state`  | string  | not null  |
+| `project_id`  | integer  | not null, foreign key  |
+| `donation_amount` | float | not null |
+| `anonymous` | boolean | not null |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+* index on `project_id`
+* `project_id` references `projects`
+* additional associations with `comments`
+
+## `schools`
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `name`  | string  | not null |
+| `city`  | string  | not null |
+| `state`  | string  | not null  |
+| `zip`  | string  | not null  |
+| `grade_range`  | string  | not null |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+* additional associations with `projects`, `teachers`
+* Note: `zip` saved as string to avoid issues with leading zeros (e.g. MA zip codes)
+index on `project_id`
