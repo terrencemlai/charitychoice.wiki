@@ -41,9 +41,9 @@ Note: Unlike other sites, DonorsChoose.org does not have a search bar that appea
 ### 6. Location Detection (Tues, 4/14/2019, 1 Day)
 * If a location is detected, shows three charities closest to the user's location<br/>
 
-### 7. Favorites and Comments (Wed, 4/15/2019, 1 Day)
+### 7. Favorites and Responses (Wed, 4/15/2019, 1 Day)
 * Visitors can follow their favorite charities by submitting their e-mails (but it does not create an account)
-* Visitors can comment on projects
+* Teachers can respond to donations on project activity timeline
 
 
 ***
