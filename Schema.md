@@ -68,3 +68,11 @@ _Reminder: Visitors do not have to create an account to make a donation, only e-
 * additional associations with `projects`, `teachers`
 * Note: `zip` saved as string to avoid issues with leading zeros (e.g. MA zip codes)
 index on `project_id`
+
+## `projectcategories`
+| column  | type | details |
+| :--- | :---: | :---|
+| `project_id`  | integer  | not null |
+| `category_id`  | integer  | not null |
+* `project_id` references `projects`
+* `category_id` references `categories`
