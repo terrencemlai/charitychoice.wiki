@@ -72,7 +72,26 @@ index on `project_id`
 ## `projectcategories`
 | column  | type | details |
 | :--- | :---: | :---|
-| `project_id`  | integer  | not null |
-| `category_id`  | integer  | not null |
+| `id`  | integer  | not null, primary key  |
+| `project_id`  | integer  | not null, foreign key |
+| `category_id`  | integer  | not null, foreign key |
+* `id` automatically generated but won't be used
 * `project_id` references `projects`
 * `category_id` references `categories`
+
+## `categories`
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key |
+| `category`  | string  | not null |
+* additional associations with `projectcategories`, `projects` (through :projectcategories)
+
+## `favorites`
+_Reminder: Visitors do not have to create an account to favorite a project, only e-mail._
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `project_id`  | integer  | not null, foreign key |
+| `email`  | string  | not null, foreign key |
+* `id` automatically generated but won't be used
+* `project_id` references `projects`
