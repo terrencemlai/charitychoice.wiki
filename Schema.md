@@ -34,7 +34,7 @@
 * additional associations with `comments`
 
 ## `donations`
-_Reminder: Visitors do not have to create an account to make a donation, only e-mail.  The name and location information can be different for each donation._
+_Reminder: Visitors do not have to create an account to make a donation, only e-mail.  The name and location information can be different for each donation.  Therefore, join tables will not be necessary._
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
@@ -44,6 +44,7 @@ _Reminder: Visitors do not have to create an account to make a donation, only e-
 | `email`  | string  | not null |
 | `city`  | string  | not null |
 | `state`  | string  | not null  |
+| `comment`  | string  | null  |
 | `project_id`  | integer  | not null, foreign key  |
 | `donation_amount` | float | not null |
 | `anonymous` | boolean | not null |
