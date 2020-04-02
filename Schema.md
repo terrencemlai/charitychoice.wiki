@@ -96,6 +96,8 @@ _Reminder: Visitors do not have to create an account to favorite a project, only
 | `id`  | integer  | not null, primary key  |
 | `project_id`  | integer  | not null, foreign key |
 | `email`  | string  | not null, foreign key |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
 * `id` automatically generated but won't be used
 * `project_id` references `projects`
 
@@ -107,5 +109,7 @@ _Reminder: Only teachers can submit responses to donations on project activity t
 | `donation_id`  | integer  | not null, foreign key |
 | `teacher_id`  | integer  | not null, foreign key |
 | `response`  | string  | not null |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
 * `donation_id` references `donations`
 * `teacher_id` references `teachers`
