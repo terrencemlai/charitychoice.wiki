@@ -29,4 +29,4 @@
 
 ### `schools`
 * `GET /api/schools/:id` - returns an individual school's information, projects and teachers
-</br>NOTE: Assuming for now that the school list is managed by the organization, so users cannot add, edit or delete schools.
+<br>NOTE: Assuming for now that the school list is managed by the organization, so users cannot add, edit or delete schools.
