@@ -26,3 +26,7 @@
 ### `favorites`
 * `POST /api/projects/:id/favorites` - allows visitor to favorite project for email updates (#create)
 * `DELETE /api/projects/:id/favorites` - allows visitor to unsubscribe from email updates (#destroy)
+
+### `schools`
+* `GET /api/schools/:id` - returns an individual school's information, projects and teachers
+</br>NOTE: Assuming for now that the school list is managed by the organization, so users cannot add, edit or delete schools.
