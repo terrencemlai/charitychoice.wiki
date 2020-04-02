@@ -8,12 +8,23 @@ To be rendered between NavBar and Footer:
 * `/`
     * `Splash`
 * `/projects/search`
-    * `ProjectsIndex`
-        * `ProjectsIndexItem`
+    * `ProjectIndex`
+        * `ProjectItem`
         * Note: Planning to have the "favorite" feature built into the item component
 * `/projects/:id`
-    * `ProjectInfoComponent`
-    * `ProjectActivityComponent`
+    * `ProjectShow`
+    * `ProjectActivity`
 * `/projects/:id/donate`
     * `DonateForm`
-* `/
+* `/schools/:id`
+    * `SchoolsItem`
+        * `ProjectsItem`
+        * `TeachersItem`
+* `/teachers/:id`
+    * `TeachersShow`
+        * `ProjectsItem`
+* `/signup`
+    * `SignupForm`
+* `/login`
+    * `SessionForm`
+
