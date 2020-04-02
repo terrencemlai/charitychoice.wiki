@@ -23,3 +23,6 @@
 * `PATCH /api/projects/:project_id/donations/:id` - allows teacher to edit their response to a donation to their project (#edit)
 * `DELETE /api/projects/:project_id/donations/:id` - allows teacher to delete their own response to a donation (#destroy)
 
+### `favorites`
+* `POST /api/projects/:id/favorites` - allows visitor to favorite project for email updates (#create)
+* `DELETE /api/projects/:id/favorites` - allows visitor to unsubscribe from email updates (#destroy)
