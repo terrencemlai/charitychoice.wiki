@@ -16,6 +16,7 @@
 * additional associations with `schools` (through `:teachers`), `donations`, `categories`, `comments`, `favorites`
 
 ## `users`
+Note: There are two kinds of user records: donors and teachers.  Donors do not need to create a full account (i.e. with personal information and password) to donate or subscribe to a project's updates, but an e-mail address is required.  Teachers must complete a formal signup process with additional required information.  The `users` table keeps record of all users and e-mail addresses, while the `teachers` table records additional information for teacher accounts.
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
