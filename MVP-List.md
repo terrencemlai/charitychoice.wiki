@@ -1,5 +1,3 @@
-Please note that this document references two different types of users: **teachers** and **visitors**.  Only teachers are allowed to create projects and must have an account, whereas  visitors are any user (or donor) who is not a teacher.
-
 ### 1. Initial Setup and Seeding (Mon, 4/6/2020, 1 Day)
 * Host on Heroku
 * Seed data for schema
