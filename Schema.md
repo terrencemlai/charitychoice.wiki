@@ -51,10 +51,9 @@ _Reminder: Visitors do not have to create an account to make a donation, only e-
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
-| `first_name`  | string  | not null |
-| `last_name`  | string  | not null  |
+| `display_name`  | string  | not null |
 | `relationship`  | string  | null |
-| `email`  | string  | not null |
+| `user_id`  | string  | not null |
 | `city`  | string  | null |
 | `state`  | string  | not null  |
 | `comment`  | string  | null  |
