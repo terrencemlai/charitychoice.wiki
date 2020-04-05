@@ -2,13 +2,13 @@ Please note that this document references two different types of users: **teache
 
 ### 1. Initial Setup and Seeding (Mon, 4/6/2020, 1 Day)
 * Host on Heroku
-* Seed data for schema<br/>
+* Seed data for schema
 * Create Rails models, including associations
 
 ### 2. Projects (Wed, 4/8/2020, 2 Days)
 * Projects display necessary info (e.g. author, description and itemized cost list)
 * Projects show goal, progress towards goal, and number of donors
-* Projects show number of days to expiration <br/>
+* Projects show number of days to expiration
 * Projects show activity timeline of donations and comments
 * Projects have a form for creation by teachers (to be addressed in conjunction with #3 below)
 
@@ -36,4 +36,6 @@ Note: Unlike other sites, DonorsChoose.org does not have a search bar that appea
 * Teachers can respond to donations on project activity timeline
 
 ### 8. Splash Page (Thurs, 4/16/2019, 1 Day)
-* 
+* Shows information about the organization and links to project listing/search
+
+### 9. Production README (Fri, 4/17/2019, 0.5 Days)
