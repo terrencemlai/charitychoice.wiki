@@ -15,26 +15,35 @@
 * `teacher_id` references `teachers`
 * additional associations with `schools` (through `:teachers`), `donations`, `categories`, `comments`, `favorites`
 
-## `teachers`
+## `users`
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
-| `honorific`  | string  | not null |
-| `first_name`  | string  | not null |
-| `last_name`  | string  | not null  |
 | `email`  | string  | not null, indexed |
-| `city`  | string  | not null |
-| `state`  | string  | not null  |
-| `school_id`  | integer  | not null, foreign key  |
-| `password_digest`  | string  | not null, indexed |
+| `is_teacher`  | boolean  | not null |
+| `teacher_id`  | integer  | not null for teachers, foreign key  |
+| `password_digest`  | string  | not null for teachers, indexed |
 | `session_token`  | string  | not null, indexed  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 * index on `email, unique: true`
+* index on `teacher_id, unique: true`
 * index on `session_token, unique: true`
-* index on `school_id`, `password_digest`
-* `school_id` references `schools`
+* index on `password_digest`
+* `teacher_id` references `teachers`
 * additional associations with `comments`
+
+## `teachers`
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `full_name`  | string  | not null |
+| `display_name`  | string  | not null  |
+| `school_id`  | integer  | not null, foreign key  |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+* `school_id` references `schools`
+* additional associations with `comments`, `users`
 
 ## `donations`
 _Reminder: Visitors do not have to create an account to make a donation, only e-mail.  The name and location information can be different for each donation.  Therefore, join tables will not be necessary._
