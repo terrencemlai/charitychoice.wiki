@@ -25,7 +25,7 @@ Please note that this document references two different types of users: **teache
 * If donation is not anonymous, it shows up on the project's respective activity timeline
 
 ### 5. Search and Categories (Mon, 4/13/2019, 1 Day)
-* Visitors can search by school, teacher, topics or location
+* Visitors can search by school, teacher, topics or location<br/>
 Note: Unlike other sites, DonorsChoose.org does not have a search bar that appears in the top nav.  Instead, there is a button that takes visitors to a robust search page.
 
 ### 6. Location Detection (Tues, 4/14/2019, 1 Day)
