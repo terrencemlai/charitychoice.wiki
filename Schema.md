@@ -127,7 +127,7 @@ _Reminder: Only teachers can submit responses to donations on project activity t
 | `id`  | integer  | not null, primary key  |
 | `donation_id`  | integer  | not null, foreign key |
 | `teacher_id`  | integer  | not null, foreign key |
-| `response_body`  | string  | not null |
+| `body`  | string  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 * `donation_id` references `donations`
