@@ -11,7 +11,7 @@
 | `updated at`  | datetime  | not null  |
 * index on `teacher_id`
 * `teacher_id` references `teachers`
-* additional associations with `schools` (through `:teachers`), `donations`, `item_lists`, `categories`, `comments`, `favorites`
+* additional associations with `schools` (through `:teachers`), `donations`, `itemizations`, `categories`, `comments`, `favorites`
 
 ## `users`
 Note: There are two kinds of user records: donors and teachers.  Donors do not need to create a full account (i.e. with personal information and password) to donate or subscribe to a project's updates, but an e-mail address is required.  Teachers must complete a formal signup process with additional required information.  The `users` table keeps record of all users and e-mail addresses while indicating whether the user is a teacher.  In parallel, the `teachers` table records additional information for teacher accounts.
