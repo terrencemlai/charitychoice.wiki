@@ -12,6 +12,7 @@
         progress: 300.00,
         donors: 4,
         favorite: true,
+        school_id: 201,
         donation_ids: [1001, 1002],
         item_ids: [5001, 5002],
         category_ids: [9001, 9002]
@@ -26,6 +27,7 @@
         progress: 800.00,
         donors: 15,
         favorite: true,
+        school_id: 305,
         donation_ids: [1005],
         item_ids: [5005],
         category_ids: [9003]
