@@ -11,7 +11,8 @@
         goal: 500.00,
         progress: 300.00,
         donors: 4,
-        favorite: true
+        favorite: true,
+        donation_ids: [1001, 10002]
       },
       2: {
         id: 2,
@@ -22,7 +23,8 @@
         goal: 1500.00,
         progress: 800.00,
         donors: 15,
-        favorite: true
+        favorite: true,
+        donation_ids: [1005]
       }
     },
     teachers: {
@@ -57,20 +59,38 @@
     },
     donations: {
       1001: {
-        name: "Apple Elementary School",
+        id: 1001,
+        display_name: "Anonymous",
+        anonymous: true,
+        relationship: "Alum",
         city: "New York",
         state: "NY",
-        zip: "10001",
-        grade_range: "Grades K-5"
+        comment: "Would love to support the arts!",
+        response_id: nil
       },
-      305: {
-        name: "Einstein High School",
+      1002: {
+        id: 1002,
+        display_name: "Jane Doe",
+        anonymous: false,
+        relationship: "Parent",
+        city: "Queens",
+        state: "NY",
+        comment: "My children are excited for this new program",
+        response_id: 1002001
+      },
+      1005: {
+        id: 1005,
+        display_name: "John Lee",
+        anonymous: false,
+        relationship: nil,
         city: "San Francisco",
         state: "CA",
-        zip: "94016",
-        grade_range: "Grades 9-12"
+        comment: "Happy to provide some supplies from my company",
+        response_id: nil
       }
     },
+    donations: {
+
   },
   ui: {
     loading: true/false
