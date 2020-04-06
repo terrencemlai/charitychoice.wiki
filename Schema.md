@@ -5,15 +5,13 @@
 | `title`  | string  | not null |
 | `description`  | text  | not null |
 | `about_students`  | text  | not null  |
-| `item_list_id`  | integer  | not null, foreign key  |
 | `teacher_id`  | integer  | not null, foreign key  |
 | `goal`  | float  | not null  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
-* index on `item_list_id`, `teacher_id`
-* `item_list_id` references `itemlists`
+* index on `teacher_id`
 * `teacher_id` references `teachers`
-* additional associations with `schools` (through `:teachers`), `donations`, `categories`, `comments`, `favorites`
+* additional associations with `schools` (through `:teachers`), `donations`, `item_lists`, `categories`, `comments`, `favorites`
 
 ## `users`
 Note: There are two kinds of user records: donors and teachers.  Donors do not need to create a full account (i.e. with personal information and password) to donate or subscribe to a project's updates, but an e-mail address is required.  Teachers must complete a formal signup process with additional required information.  The `users` table keeps record of all users and e-mail addresses while indicating whether the user is a teacher.  In parallel, the `teachers` table records additional information for teacher accounts.
@@ -97,6 +95,18 @@ index on `project_id`
 | `id`  | integer  | not null, primary key |
 | `category`  | string  | not null |
 * additional associations with `projectcategories`, `projects` (through :projectcategories)
+
+## `item_lists`
+| column  | type | details |
+| :--- | :---: | :---|
+| `id`  | integer  | not null, primary key  |
+| `project_id`  | integer  | not null, foreign key |
+| `description`  | string  | not null |
+| `cost` | float | not null |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+* `id` automatically generated but won't be used
+* `project_id` references `projects`
 
 ## `favorites`
 _Reminder: Visitors do not have to create an account to favorite a project, only e-mail._
