@@ -5,6 +5,6 @@
 
 * [MVP List](https://github.com/terrencemlai/charitychoice/wiki/MVP-List)
 * [Schema](https://github.com/terrencemlai/charitychoice/wiki/Schema)
-* [Sample State Schema](https://github.com/terrencemlai/charitychoice/wiki/Sample-State)
+* [Sample State](https://github.com/terrencemlai/charitychoice/wiki/Sample-State)
 * [Backend Routes](https://github.com/terrencemlai/charitychoice/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/terrencemlai/charitychoice/wiki/Frontend-Routes)
