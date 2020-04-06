@@ -138,6 +138,7 @@
         id: 9003,
         category: "Technology"
       }   
+    },
   },
   ui: {
     loading: true/false
