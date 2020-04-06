@@ -8,7 +8,10 @@
         description: "We need new easels for our artroom",
         about_students: "My students are primarily from low-income households",
         teacher_id: 101,
-        goal: 500.00
+        goal: 500.00,
+        progress: 300.00,
+        donors: 4,
+        favorite: true
       },
       2: {
         id: 2,
@@ -16,7 +19,10 @@
         description: "We need new laptops to replace old ones",
         about_students: "My students are primarily from low-income households",
         teacher_id: 112,
-        goal: 1500.00
+        goal: 1500.00,
+        progress: 800.00,
+        donors: 15,
+        favorite: true
       }
     },
     teachers: {
@@ -33,6 +39,24 @@
     },
     schools: {
       201: {
+        id: 201,
+        name: "Apple Elementary School",
+        city: "New York",
+        state: "NY",
+        zip: "10001",
+        grade_range: "Grades K-5"
+      },
+      305: {
+        id: 305,
+        name: "Einstein High School",
+        city: "San Francisco",
+        state: "CA",
+        zip: "94016",
+        grade_range: "Grades 9-12"
+      }
+    },
+    donations: {
+      1001: {
         name: "Apple Elementary School",
         city: "New York",
         state: "NY",
@@ -46,7 +70,7 @@
         zip: "94016",
         grade_range: "Grades 9-12"
       }
-    }
+    },
   },
   ui: {
     loading: true/false
