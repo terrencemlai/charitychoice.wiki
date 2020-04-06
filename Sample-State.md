@@ -147,7 +147,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    projectForm: ["Description cannot be blank"],
+    donateForm: ["Email cannot be blank"]
   },
   session: { 
     currentUserId: 700,
