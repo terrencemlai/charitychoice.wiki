@@ -48,7 +48,9 @@
         city: "New York",
         state: "NY",
         zip: "10001",
-        grade_range: "Grades K-5"
+        grade_range: "Grades K-5",
+        teacher_ids: [101],
+        project_ids: [1]
       },
       305: {
         id: 305,
@@ -56,7 +58,9 @@
         city: "San Francisco",
         state: "CA",
         zip: "94016",
-        grade_range: "Grades 9-12"
+        grade_range: "Grades 9-12",
+        teacher_ids: [112],
+        project_ids: [2]
       }
     },
     donations: {
@@ -127,6 +131,9 @@
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { 
+    currentUserId: 25,
+    is_teacher: false
+  }
 }
 ```
