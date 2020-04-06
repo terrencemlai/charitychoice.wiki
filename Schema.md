@@ -96,7 +96,7 @@ index on `project_id`
 | `category`  | string  | not null |
 * additional associations with `projectcategories`, `projects` (through :projectcategories)
 
-## `item_lists`
+## `itemizations`
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
