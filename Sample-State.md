@@ -13,7 +13,8 @@
         donors: 4,
         favorite: true,
         donation_ids: [1001, 1002],
-        item_ids: [5001, 5002]
+        item_ids: [5001, 5002],
+        category_ids: [9001, 9002]
      },
       2: {
         id: 2,
@@ -26,7 +27,8 @@
         donors: 15,
         favorite: true,
         donation_ids: [1005],
-        item_ids: [5005]
+        item_ids: [5005],
+        category_ids: [9003]
       }
     },
     teachers: {
@@ -122,7 +124,20 @@
         description: "2 new laptops",
         cost: "1500.00"
       }
-   }
+    },
+    categories: {
+      9001: {
+        id: 9001,
+        category: "Art"
+      },   
+      9002: {
+        id: 9002,
+        category: "Culture"
+      },   
+      9003: {
+        id: 9003,
+        category: "Technology"
+      }   
   },
   ui: {
     loading: true/false
