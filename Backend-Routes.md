@@ -1,6 +1,6 @@
 ### `session`
-* `POST /api/session` - log in for teachers (#create)
-* `DELETE /api/session` - log out for teachers (#destroy)
+* `POST /api/session` - log in for users (#create)
+* `DELETE /api/session` - log out for users (#destroy)
 
 ### `projects`
 * `GET /api/projects` - returns relevant projects based on filters from search page (#index)
@@ -14,14 +14,12 @@
 
 ### `teachers`
 * `GET /api/teachers/:id` - returns individual teacher and their projects (#show)
-* `POST /api/teacher` - allows a teacher to create a new account (#create)
-* `PATCH /api/teacher/:id` - allows a teacher to edit their project (#edit)
-* `DELETE /api/teacher/:id` - removes a project (#destroy)
+* `POST /api/teacher` - allows a teacher to create a new account by way of users table (#create)
+* `PATCH /api/teacher/:id` - allows a teacher to edit their account (#edit)
 
-### `responses`
-* `POST /api/projects/:project_id/donations/:id` - allows teacher to create a single response to a donation to their project (#create)
-* `PATCH /api/projects/:project_id/donations/:id` - allows teacher to edit their response to a donation to their project (#edit)
-* `DELETE /api/projects/:project_id/donations/:id` - allows teacher to delete their own response to a donation (#destroy)
+### `users`
+* `GET /api/users/:id` - returns information for an individual user (#show)
+* `POST /api/users` - allows a user to submit their e-mail address for records, indicating whether they are a teacher or donor (#create)
 
 ### `favorites`
 * `POST /api/projects/:id/favorites` - allows visitor to favorite project for email updates (#create)
