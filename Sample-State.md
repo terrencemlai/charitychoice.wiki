@@ -15,7 +15,7 @@
         title: "Computer Lab Update",
         description: "We need new laptops to replace old ones",
         about_students: "My students are primarily from low-income households",
-        teacher_id: 201,
+        teacher_id: 112,
         goal: 1500.00
       }
     },
@@ -23,29 +23,29 @@
       101: {
         id: 101,
         display_name: "Mr. Smith",
-
-        authoredChirpIds: [1, 3],        
+        school_id: 201     
       },
-      201: {
-        id: 201,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      112: {
+        id: 112,
+        display_name: "Mr. Smith",
+        school_id: 305    
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+    schools: {
+      201: {
+        name: "Apple Elementary School",
+        city: "New York",
+        state: "NY",
+        zip: "10001",
+        grade_range: "Grades K-5"
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+      305: {
+        name: "Einstein High School",
+        city: "San Francisco",
+        state: "CA",
+        zip: "94016",
+        grade_range: "Grades 9-12"
+      }
     }
   },
   ui: {
