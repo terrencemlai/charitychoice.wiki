@@ -12,8 +12,9 @@
         progress: 300.00,
         donors: 4,
         favorite: true,
-        donation_ids: [1001, 10002]
-      },
+        donation_ids: [1001, 1002],
+        item_ids: [5001, 5002]
+     },
       2: {
         id: 2,
         title: "Computer Lab Update",
@@ -24,7 +25,8 @@
         progress: 800.00,
         donors: 15,
         favorite: true,
-        donation_ids: [1005]
+        donation_ids: [1005],
+        item_ids: [5005]
       }
     },
     teachers: {
@@ -35,7 +37,7 @@
       },
       112: {
         id: 112,
-        display_name: "Mr. Smith",
+        display_name: "Ms. Kotch",
         school_id: 305    
       }
     },
@@ -66,7 +68,8 @@
         city: "New York",
         state: "NY",
         comment: "Would love to support the arts!",
-        response_id: nil
+        response_id: nil,
+        created_at: "2020-01-01 00:00:00"
       },
       1002: {
         id: 1002,
@@ -76,7 +79,8 @@
         city: "Queens",
         state: "NY",
         comment: "My children are excited for this new program",
-        response_id: 1002001
+        response_id: 1002001,
+        created_at: "2020-01-01 00:00:00"
       },
       1005: {
         id: 1005,
@@ -86,11 +90,35 @@
         city: "San Francisco",
         state: "CA",
         comment: "Happy to provide some supplies from my company",
-        response_id: nil
+        response_id: nil,
+        created_at: "2020-01-01 00:00:00"
       }
     },
-    donations: {
-
+    responses: {
+      1002001: {
+        id: 1002001,
+        display_name: "Mr. Smith",
+        body: "Thank you!"
+        create_at: "2020-01-01 12:00:00",
+      }     
+    },
+    itemizations: {
+      5001: {
+        id: 5001,
+        description: "Easel",
+        cost: "300.00"
+      },   
+      5002: {
+        id: 5002,
+        description: "Paint brushes",
+        cost: "200.00"
+      },   
+      5005: {
+        id: 5005,
+        description: "2 new laptops",
+        cost: "1500.00"
+      }
+   }
   },
   ui: {
     loading: true/false
