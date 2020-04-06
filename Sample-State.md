@@ -150,7 +150,7 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { 
-    currentUserId: 25,
+    currentUserId: 700,
     is_teacher: false
   }
 }
