@@ -72,6 +72,8 @@ _Reminder: Visitors do not have to create an account to make a donation, only e-
 | `city`  | string  | not null |
 | `state`  | string  | not null  |
 | `zip`  | string  | not null  |
+| `latitude` | float | not null |
+| `longitude` | float | not null |
 | `grade_range`  | string  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
@@ -79,7 +81,7 @@ _Reminder: Visitors do not have to create an account to make a donation, only e-
 * Note: `zip` saved as string to avoid issues with leading zeros (e.g. MA zip codes)
 index on `project_id`
 
-## `projectcategories`
+## `categoryassociations`
 | column  | type | details |
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key  |
@@ -94,7 +96,7 @@ index on `project_id`
 | :--- | :---: | :---|
 | `id`  | integer  | not null, primary key |
 | `category`  | string  | not null |
-* additional associations with `projectcategories`, `projects` (through :projectcategories)
+* additional associations with `categoryassociations`, `projects` (through :categoryassociations)
 
 ## `itemizations`
 | column  | type | details |
