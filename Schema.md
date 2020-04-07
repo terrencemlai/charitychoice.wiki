@@ -23,6 +23,7 @@ Note: There are two kinds of user records: donors and teachers.  Donors do not n
 | `teacher_id`  | integer  | not null for teachers, foreign key  |
 | `password_digest`  | string  | not null for teachers, indexed |
 | `session_token`  | string  | not null, indexed  |
+| `display_name`  | string  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 * index on `email, unique: true`
