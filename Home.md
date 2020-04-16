@@ -1,5 +1,5 @@
-# Welcome to the CharityChoice wiki!
-### Clone of [DonorsChoose.org](http://www.donorschoose.org) by Terrence Lai
+# Welcome to the [CharityChoice](https://charitychoice.herokuapp.com/) wiki!
+### Clone of DonorsChoose.org by Terrence Lai
 
 ***
 
